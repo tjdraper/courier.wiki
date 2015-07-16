@@ -2,4 +2,19 @@
 
 Installation is just like any other ExpressionEngine add-on. Put the courier directory in your ExpressionEngine `third_party` directory and install the module from the ExpressionEngine control panel.
 
-## Google Authentication
+## Set Up Google Authentication
+
+This add-on requires the Gmail API to be activated with your Google Apps account and you’ll have to create a project in the Google Developers Console.
+
+1. Go to the Google Developers Console and log in with the developer account you would like to use for the API access.
+2. Create a new project.
+3. Go into your projects settings and click on APIs in the sidebar.
+4. Click on the Gmail API and enable it.
+5. Next click on credentials.
+6. Click on "Create new Client ID"
+7. Leave the type set as "Web application"
+8. In the "Authorized JavaScript origins" area, enter the full domain name.
+9. For the "Authorized redirect URL" you need to enter a very specific URL, customizing only the domain and path to/name of your admin.php file.
+    https://mydomain.com/admin.php?/cp/addons_modules/show_module_cp&module=courier&method=authorize_list&auth_success=true
+10. Now you will need to download the JSON.
+11. Rename the resulting downloaded JSON file to `client_secret.json` and put it in the directory `courier/lib/auth_config`
