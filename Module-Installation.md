@@ -32,3 +32,9 @@ If you are using Mandrill already with ExpressionEngine and have the Mandrill AP
 ```
 $config['courier_mandrill_key'] = $config['smtp_password'];
 ```
+
+## Cron
+
+The list works off a server Cron calling a PHP method as you might expect so you’ll have to set up a Cron to call the endpoint. The endpoint is an EE ACT url so it will be different for every installation. The endpoint is provided on Courier's settings page.
+
+I recommend running the Cron every 1 minute. It’s light-weight particularly if there's no mail so there should not be a problem.
