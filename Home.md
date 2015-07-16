@@ -1,6 +1,6 @@
 ## Why?
 
-Courier is an ExpressionEngine add-on for creating simple but reliable email communication lists. It checks a Gmail inbox for mail and sends any mail in the inbox to the members of the list using the Gmail api.
+Courier is an ExpressionEngine add-on for creating simple but reliable email communication lists. It checks a Gmail inbox for mail and sends any mail in the inbox to the members using of the list using the Gmail api and sending via Mandrill.
 
 I wrote it because my local church makes great use of a members mailing list where we keep each other informed about what's going on in our lives, let people know about prayer requests, have fun, send info, involve each other in the day to day of community life, and more.
 
