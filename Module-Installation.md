@@ -18,3 +18,17 @@ This add-on requires the Gmail API to be activated with your Google Developer ac
     https://mydomain.com/admin.php?/cp/addons_modules/show_module_cp&module=courier&method=authorize_list&auth_success=true
 10. Now you will need to download the JSON.
 11. Rename the resulting downloaded JSON file to `client_secret.json` and put it in the directory `courier/lib/auth_config`
+
+## Config File and Mandrill
+
+The sending of the emails is done using the Mandrill API and you will need to have a Mandrill account and an API key set up. The API key must be set in your config file.
+
+```
+$config['courier_mandrill_key'] = 'your_api_key';
+```
+
+If you are using Mandrill already with ExpressionEngine and have the Mandrill API Key set up with EE config as smtp_password (which I recommend), then you could do something like this so you can still have the Mandrill API key in one place:
+
+```
+$config['courier_mandrill_key'] = $config['smtp_password'];
+```
