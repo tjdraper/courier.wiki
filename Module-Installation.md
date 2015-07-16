@@ -4,7 +4,7 @@ Installation is just like any other ExpressionEngine add-on. Put the courier dir
 
 ## Set Up Google Authentication
 
-This add-on requires the Gmail API to be activated with your Google Apps account and you’ll have to create a project in the Google Developers Console.
+This add-on requires the Gmail API to be activated with your Google Developer account and you’ll have to create a project in the Google Developers Console.
 
 1. Go to the Google Developers Console and log in with the developer account you would like to use for the API access.
 2. Create a new project.
